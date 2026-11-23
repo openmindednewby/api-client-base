@@ -2,6 +2,15 @@
 
 All notable changes to `@dloizides/api-client-base` are documented here.
 
+## [Unreleased]
+
+### Added
+- `parseFieldErrors(errorOrBody)` and the `FieldError {path, message, code?}` type (FORM-VALID-1 "One validation contract"). Reads
+  FastEndpoints ProblemDetails `errors[]`, the FastEndpoints default / ASP.NET `errors:{field:[msg]}` map, the invoice-core
+  `{errors: FieldError[]}` list, and a thrown error carrying the body in `.body`, `.data`, `.response.data` or `.details`
+  (JSON strings parsed). Paths are camel-cased per segment. Returns `[]` for any status other than 400/422, a non-JSON
+  body or a body without `errors`.
+
 ## [1.1.0] - 2026-09-06
 
 ### Fixed

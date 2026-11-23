@@ -71,6 +71,8 @@ export {
 } from './errors/errorMatcher';
 export { classifyAxiosError } from './errors/classifyAxiosError';
 export type { AxiosErrorLike } from './errors/classifyAxiosError';
+export { parseFieldErrors } from './errors/parseFieldErrors';
+export type { FieldError } from './errors/FieldError';
 
 // --- Pure helpers ---
 export { extractErrorCode } from './utils/extractErrorCode';
